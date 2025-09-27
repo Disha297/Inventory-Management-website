@@ -1,0 +1,303 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: hsl(220, 15%, 97%);
+  --foreground: hsl(220, 20%, 10%);
+  --card: hsl(220, 15%, 100%);
+  --card-foreground: hsl(220, 20%, 10%);
+  --popover: hsl(220, 15%, 100%);
+  --popover-foreground: hsl(220, 20%, 10%);
+  --primary: hsl(217, 91%, 60%);
+  --primary-foreground: hsl(220, 15%, 100%);
+  --secondary: hsl(220, 14%, 96%);
+  --secondary-foreground: hsl(220, 20%, 15%);
+  --muted: hsl(220, 14%, 96%);
+  --muted-foreground: hsl(220, 13%, 45%);
+  --accent: hsl(210, 100%, 95%);
+  --accent-foreground: hsl(217, 91%, 60%);
+  --destructive: hsl(0, 84%, 60%);
+  --destructive-foreground: hsl(220, 15%, 100%);
+  --border: hsl(220, 13%, 91%);
+  --input: hsl(220, 13%, 91%);
+  --ring: hsl(217, 91%, 60%);
+  --chart-1: hsl(217, 91%, 60%);
+  --chart-2: hsl(142, 76%, 36%);
+  --chart-3: hsl(48, 96%, 53%);
+  --chart-4: hsl(339, 82%, 52%);
+  --chart-5: hsl(142, 69%, 58%);
+  --sidebar: hsl(220, 15%, 100%);
+  --sidebar-foreground: hsl(220, 20%, 10%);
+  --sidebar-primary: hsl(217, 91%, 60%);
+  --sidebar-primary-foreground: hsl(220, 15%, 100%);
+  --sidebar-accent: hsl(210, 100%, 95%);
+  --sidebar-accent-foreground: hsl(217, 91%, 60%);
+  --sidebar-border: hsl(220, 13%, 91%);
+  --sidebar-ring: hsl(217, 91%, 60%);
+  --font-sans: 'Inter', system-ui, sans-serif;
+  --font-serif: Georgia, serif;
+  --font-mono: Menlo, monospace;
+  --radius: 8px;
+  --shadow-2xs: 0px 2px 0px 0px hsl(217, 91%, 60%, 0.00);
+  --shadow-xs: 0px 2px 0px 0px hsl(217, 91%, 60%, 0.00);
+  --shadow-sm: 0px 2px 0px 0px hsl(217, 91%, 60%, 0.00), 0px 1px 2px -1px hsl(217, 91%, 60%, 0.00);
+  --shadow: 0px 2px 0px 0px hsl(217, 91%, 60%, 0.00), 0px 1px 2px -1px hsl(217, 91%, 60%, 0.00);
+  --shadow-md: 0px 2px 0px 0px hsl(217, 91%, 60%, 0.00), 0px 2px 4px -1px hsl(217, 91%, 60%, 0.00);
+  --shadow-lg: 0px 2px 0px 0px hsl(217, 91%, 60%, 0.00), 0px 4px 6px -1px hsl(217, 91%, 60%, 0.00);
+  --shadow-xl: 0px 2px 0px 0px hsl(217, 91%, 60%, 0.00), 0px 8px 10px -1px hsl(217, 91%, 60%, 0.00);
+  --shadow-2xl: 0px 2px 0px 0px hsl(217, 91%, 60%, 0.00);
+  --tracking-normal: 0em;
+  --spacing: 0.25rem;
+}
+
+.dark {
+  --background: hsl(220, 20%, 8%);
+  --foreground: hsl(220, 15%, 91%);
+  --card: hsl(220, 18%, 12%);
+  --card-foreground: hsl(220, 15%, 85%);
+  --popover: hsl(220, 20%, 8%);
+  --popover-foreground: hsl(220, 15%, 91%);
+  --primary: hsl(217, 91%, 60%);
+  --primary-foreground: hsl(220, 15%, 100%);
+  --secondary: hsl(220, 15%, 20%);
+  --secondary-foreground: hsl(220, 15%, 85%);
+  --muted: hsl(220, 15%, 15%);
+  --muted-foreground: hsl(220, 13%, 50%);
+  --accent: hsl(217, 91%, 15%);
+  --accent-foreground: hsl(217, 91%, 70%);
+  --destructive: hsl(0, 84%, 60%);
+  --destructive-foreground: hsl(220, 15%, 100%);
+  --border: hsl(220, 13%, 18%);
+  --input: hsl(220, 13%, 18%);
+  --ring: hsl(217, 91%, 60%);
+  --chart-1: hsl(217, 91%, 60%);
+  --chart-2: hsl(142, 76%, 40%);
+  --chart-3: hsl(48, 96%, 55%);
+  --chart-4: hsl(339, 82%, 55%);
+  --chart-5: hsl(142, 69%, 60%);
+  --sidebar: hsl(220, 18%, 12%);
+  --sidebar-foreground: hsl(220, 15%, 85%);
+  --sidebar-primary: hsl(217, 91%, 60%);
+  --sidebar-primary-foreground: hsl(220, 15%, 100%);
+  --sidebar-accent: hsl(217, 91%, 15%);
+  --sidebar-accent-foreground: hsl(217, 91%, 70%);
+  --sidebar-border: hsl(220, 13%, 18%);
+  --sidebar-ring: hsl(217, 91%, 60%);
+  --font-sans: 'Inter', system-ui, sans-serif;
+  --font-serif: Georgia, serif;
+  --font-mono: Menlo, monospace;
+  --radius: 8px;
+  --shadow-2xs: 0px 2px 0px 0px hsl(217, 91%, 60%, 0.00);
+  --shadow-xs: 0px 2px 0px 0px hsl(217, 91%, 60%, 0.00);
+  --shadow-sm: 0px 2px 0px 0px hsl(217, 91%, 60%, 0.00), 0px 1px 2px -1px hsl(217, 91%, 60%, 0.00);
+  --shadow: 0px 2px 0px 0px hsl(217, 91%, 60%, 0.00), 0px 1px 2px -1px hsl(217, 91%, 60%, 0.00);
+  --shadow-md: 0px 2px 0px 0px hsl(217, 91%, 60%, 0.00), 0px 2px 4px -1px hsl(217, 91%, 60%, 0.00);
+  --shadow-lg: 0px 2px 0px 0px hsl(217, 91%, 60%, 0.00), 0px 4px 6px -1px hsl(217, 91%, 60%, 0.00);
+  --shadow-xl: 0px 2px 0px 0px hsl(217, 91%, 60%, 0.00), 0px 8px 10px -1px hsl(217, 91%, 60%, 0.00);
+  --shadow-2xl: 0px 2px 0px 0px hsl(217, 91%, 60%, 0.00);
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply font-sans antialiased bg-background text-foreground;
+  }
+}
+
+/* Custom transitions for sidebar */
+.sidebar-transition {
+  transition: transform 0.3s ease-in-out;
+}
+
+@media (max-width: 768px) {
+  .sidebar-hidden {
+    transform: translateX(-100%);
+  }
+}
+
+/* Custom scrollbar styles */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: hsl(var(--muted));
+}
+
+::-webkit-scrollbar-thumb {
+  background: hsl(var(--muted-foreground) / 0.3);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: hsl(var(--muted-foreground) / 0.5);
+}
+
+/* Animation utilities */
+@keyframes shimmer {
+  0% {
+    background-position: -200px 0;
+  }
+  100% {
+    background-position: calc(200px + 100%) 0;
+  }
+}
+
+.animate-shimmer {
+  animation: shimmer 2s ease-in-out infinite;
+  background: linear-gradient(
+    90deg,
+    hsl(var(--muted)) 0%,
+    hsl(var(--muted-foreground) / 0.1) 20%,
+    hsl(var(--muted-foreground) / 0.1) 60%,
+    hsl(var(--muted)) 100%
+  );
+  background-size: 200px 100%;
+}
+
+/* Custom focus styles */
+.focus-visible-ring {
+  @apply focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2;
+}
+
+/* Card hover effects */
+.card-hover {
+  @apply transition-all duration-200 hover:shadow-md hover:scale-[1.02];
+}
+
+/* Status indicator styles */
+.status-indicator {
+  @apply inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium;
+}
+
+.status-success {
+  @apply bg-green-100 text-green-700 dark:bg-green-900/20 dark:text-green-400;
+}
+
+.status-warning {
+  @apply bg-yellow-100 text-yellow-700 dark:bg-yellow-900/20 dark:text-yellow-400;
+}
+
+.status-error {
+  @apply bg-red-100 text-red-700 dark:bg-red-900/20 dark:text-red-400;
+}
+
+.status-info {
+  @apply bg-blue-100 text-blue-700 dark:bg-blue-900/20 dark:text-blue-400;
+}
+
+/* Loading skeleton animation */
+.loading-skeleton {
+  @apply animate-pulse bg-muted rounded;
+}
+
+/* Dashboard specific styles */
+.dashboard-grid {
+  @apply grid gap-6;
+}
+
+.summary-card {
+  @apply bg-card p-6 rounded-lg border border-border transition-shadow hover:shadow-md;
+}
+
+.activity-row {
+  @apply border-b border-border last:border-0 py-3 transition-colors hover:bg-accent;
+}
+
+/* Inventory table styles */
+.inventory-table {
+  @apply w-full border-collapse;
+}
+
+.inventory-table th {
+  @apply text-left font-medium text-muted-foreground pb-3 border-b border-border;
+}
+
+.inventory-table td {
+  @apply py-3 align-top;
+}
+
+/* Form styles */
+.form-section {
+  @apply space-y-6;
+}
+
+.form-group {
+  @apply space-y-2;
+}
+
+.form-grid {
+  @apply grid gap-4;
+}
+
+/* Alert styles */
+.alert-banner {
+  @apply flex items-center space-x-3 p-4 rounded-lg border;
+}
+
+.alert-success {
+  @apply bg-green-100 border-green-200 text-green-700 dark:bg-green-900/20 dark:border-green-800 dark:text-green-400;
+}
+
+.alert-warning {
+  @apply bg-yellow-100 border-yellow-200 text-yellow-700 dark:bg-yellow-900/20 dark:border-yellow-800 dark:text-yellow-400;
+}
+
+.alert-error {
+  @apply bg-red-100 border-red-200 text-red-700 dark:bg-red-900/20 dark:border-red-800 dark:text-red-400;
+}
+
+.alert-info {
+  @apply bg-blue-100 border-blue-200 text-blue-700 dark:bg-blue-900/20 dark:border-blue-800 dark:text-blue-400;
+}
+
+/* Print styles */
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  
+  .print-break-before {
+    page-break-before: always;
+  }
+  
+  .print-break-after {
+    page-break-after: always;
+  }
+}
+
+/* High contrast mode support */
+@media (prefers-contrast: high) {
+  :root {
+    --border: hsl(220, 13%, 70%);
+    --muted: hsl(220, 14%, 85%);
+    --muted-foreground: hsl(220, 13%, 30%);
+  }
+  
+  .dark {
+    --border: hsl(220, 13%, 30%);
+    --muted: hsl(220, 15%, 25%);
+    --muted-foreground: hsl(220, 13%, 70%);
+  }
+}
+
+/* Reduced motion support */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+  
+  .animate-pulse,
+  .animate-spin,
+  .animate-shimmer {
+    animation: none !important;
+  }
+}
